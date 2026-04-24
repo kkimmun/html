@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple</title>
+
+    <style>
+        div{
+            border: 1px solid red;
+        }
+
+        #head-3{
+            width: 150px;
+            height: 160px;
+        }
+
+        /*----------------------------------------------------*/
+
+        #head-3{
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        #util{
+            display: flex;
+            flex-direction: column;
+            padding-right: 12px;
+        }
+
+        #util>a{
+            color: #cecece;
+            text-decoration: none;
+
+            &:hover{
+                color: #1a1a1a;
+                font-weight: 600;
+            }
+        }
+    </style>
+
+
+</head>
+<body>
+    <div id="head-3">
+        <div id="util">
+            <a href="#">회원가입</a>
+            <a href="#">로그인</a>
+            <a href="#">장바구니</a>
+        </div>
+    </div>
+</body>
+</html>

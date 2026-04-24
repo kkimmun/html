@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>배경</title>
+
+    <style>
+        body{
+            background: black;
+            color: white;
+        }
+
+        #bg-color{
+            border: 50px solid white;
+            padding: 30px;
+            background: rgb(141, 135, 80);
+            width: 50%;
+            /*div요소의 content영역의 가로길이를 부모요소의 50%로 지정하겠다.*/
+            box-sizing: border-box;
+            /*가로 길이 설정을 border영역까지 포함하는 속성 */
+        }
+
+        #bg-image{
+            border: 1px red solid;
+            width: 70%;
+            height: 800px;
+            background-image: url("https://t1.daumcdn.net/brunch/service/guest/image/RoxeRhP6kkU6Y9tOWs40WtH1uPw.JPG");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: auto;
+            background-attachment: fixed;
+        }
+
+        .test{
+            border: 10px dashed white;
+            margin: 40px;
+            padding: 40px;
+            background-color: lightgray;
+        }
+
+        #div1{
+            background-clip: border-box;
+        }
+        #div2{
+            background-clip: padding-box;
+        }
+        #div3{
+            background-clip: content-box;
+        }
+
+
+
+
+
+    </style>
+
+</head>
+<body>
+    <h1>배경관련 스타일(background-)</h1>
+
+    <h3>background-color : 배경색을 지정하는 속성</h3>
+
+    <div id="bg-color">7분 있으면 점심시간</div>
+
+    <hr>
+
+    <h3>배경으로 이미지 넣기</h3>
+
+    <pre>
+        선택자{
+            background-image: url(이미지 경로);
+            background-repeat : repeat / repeat-x / repeat-y / no-repeat
+            background-size : auto / contain / over / 숫자(%)
+            background-position : left / right / center ;
+                                  top  / center / botton;
+            background-attachment : scroll / fixed;
+        }
+    </pre>
+
+    <div id="bg-image"></div>
+
+    <hr>
+
+    <h3>background-clip :배경범위 지정</h3>
+
+    <div id="div1" class="test">행복한 삶을 살기위해 필요한 것은 거의 없다. -마르쿠스 아우렐리우스 안토니우스</div>
+    <div id="div2" class="test">행복한 삶을 살기위해 필요한 것은 거의 없다. -마르쿠스 아우렐리우스 안토니우스</div>
+    <div id="div3" class="test">행복한 삶을 살기위해 필요한 것은 거의 없다. -마르쿠스 아우렐리우스 안토니우스</div>
+    <div id="div4" class="test">행복한 삶을 살기위해 필요한 것은 거의 없다. -마르쿠스 아우렐리우스 안토니우스</div>
+
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>

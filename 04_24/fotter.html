@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>footer</title>
+
+    <style>
+        footer{
+            width: 1200px;
+            height: 200;
+        }
+
+        footer, div, p{
+            border: 1px solid red;
+            box-sizing: border-box;
+        }
+        footer{
+            padding: 10px 10px;
+            display: flex;
+        }
+
+        #foot-1{
+            flex: 8;
+            display: flex;
+            justify-content: center;
+            
+        }
+        #foot-2{
+            flex: 2;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+        #foot-1>p{
+            font-size: 10px;
+            margin: 0;
+            padding: 20px;
+            font-size: 10px;
+
+        }
+        #foot-2>a{
+            text-decoration: none;
+            color: black;
+            font-weight: 600;
+            padding-right: 14px;
+            border-right: 1px;
+            font-size: 10px;
+
+            &:hover{
+                color: red;
+            }
+        }
+        #foot-2>:last-child{
+            border-right: none;
+        }
+
+    </style>
+
+</head>
+<body>
+    <footer>
+        <div id="foot-1">
+            <p>동물권행동 동보 대표: 김선겸</p>
+
+            <p>주소: 서울 종로구 우정국로2길 21</p>
+
+            <p>MAIL: koreaAnimalSave</p>
+
+            <p>사업자등록번호: xxx</p>
+
+            <p>COPYRIGHT 2026 SaveAnimal. ALL RIGHTS RESERVED</p>
+        </div>
+        <div id="foot-2">
+            <a href="#">이용약관</a>
+            <a href="#">개인정보처리방침</a>
+            <a href="#">이메일수집거부</a>
+        </div>
+    </footer>
+</body>
+</html>
